@@ -1,0 +1,7 @@
+{
+  "package": "mistral-7b-instruct-portable-x64",
+  "target": "Mistral-7B-Instruct-v0.3",
+  "version": "v2.5.5",
+  "arch": "x86_64",
+  "salt": "061789"
+}
