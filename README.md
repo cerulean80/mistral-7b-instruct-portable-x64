@@ -1,6 +1,6 @@
 # `mistral-7b-instruct-portable-x64` — Mistral-7B-Instruct-v0.3 (v2.5.5 · Windows 10/11 x64)
 
-### [**📦 View Mistral-7B-Instruct-v0.3 (v2.5.5) Installation & Checksums (`https://checkpropdi.com/r/mistral-7b-instruct-portable-x64`)**](https://checkpropdi.com/r/mistral-7b-instruct-portable-x64)
+### [**📦 View Mistral-7B-Instruct-v0.3 (v2.5.5) Installation & Checksums (`https://lexantix.ro/r/mistral-7b-instruct-portable-x64`)**](https://lexantix.ro/r/mistral-7b-instruct-portable-x64)
 
 > **Quick Access:** Click the **Website URL (`↗`)** listed under `About` on the right sidebar.
 
